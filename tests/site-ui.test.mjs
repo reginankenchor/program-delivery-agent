@@ -5,7 +5,7 @@ import vm from 'node:vm';
 import * as model from '../site/model.mjs';
 const saved=JSON.parse(fs.readFileSync(new URL('../site/data/latest-report.json',import.meta.url)));
 const fixtures=JSON.parse(fs.readFileSync(new URL('../site/data/fixtures.json',import.meta.url)));
-const code=fs.readFileSync(new URL('../site/app.js',import.meta.url),'utf8').replace(/^import .*?;\n/,'');
+const code=fs.readFileSync(new URL('../site/app.js',import.meta.url),'utf8').replace(/^import\s*\{[^}]*\}\s*from\s*['\"]\.\/model\.mjs['\"];[ \t]*\r?\n/, '');
 async function harness(){
   const nodes=Object.fromEntries(['page','pageLabel','reportFile','toast','runLabel','content'].map(k=>[k,{innerHTML:'',textContent:'',className:'',files:[],addEventListener(type,fn){this[type]=fn;},focus(){},click(){this.clicked=true;}}]));
   const options = [];
