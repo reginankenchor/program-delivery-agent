@@ -183,7 +183,7 @@ function workspace() {
         engineering records across projects—with traceable evidence and human oversight.</p>
         <div class="btnrow">
           ${btn('Open agent report', '#/report', true)}
-          ${btn('Run agent on GitHub ↗', WORKFLOW)}
+          ${btn('View GitHub workflow ↗', WORKFLOW)}
         </div>
       </div>
       <div class="hero-art" aria-label="The agent compares GitHub and Jira evidence">
