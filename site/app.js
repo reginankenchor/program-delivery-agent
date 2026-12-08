@@ -592,7 +592,7 @@ function about() {
           </ul>
 
           <h2>What the website does</h2>
-          <p>It displays a saved report. “Run agent on GitHub” opens the workflow page;
+          <p>It displays a saved report. “View GitHub workflow” opens the workflow page;
           the model runs in GitHub Actions, not this browser. Importing a report reads
           it in this browser tab and does not upload it to a server. Refreshing
           restores the saved report.</p>
